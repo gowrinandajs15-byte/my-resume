@@ -1,0 +1,69 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing:border_box;
+
+}
+  body{
+       front-family: 'Segoe UI',Tahoma,Geneva,verdana,sans-serif;
+
+    background: #2A7B9B;
+background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+
+  colour:#020a0e
+  line_height:1.6;
+  min_height:100vh;
+  }
+
+  header{
+    text-align:center;
+    background-color:rbha(241,218,218,0.95);
+    box-shadow:rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  }
+    nav ul{
+        display:flex;
+        gap:2rem;
+        justify-content: center;
+        list-style: none;
+
+    }
+    nav{
+        background-color:rgba(255,255,255,0.95);
+        padding:1rem;
+        box_shadow:rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    nav ul li a{
+        color:#667eea
+        padding: 0.5em 1rem;
+        border-radius:5px;
+        text-decoration:none;
+        transition:all 0.5s,ease;
+
+    }
+    nav ul li a:hover{
+             background-color: #667eea;
+             color:white;
+             transform:transalateY(-10px);
+    }
+    #skills{
+        display:flex;
+        gap:1.5rem
+        justify-content: flex-start;
+    }
+    #Skills figure image{
+         width: 10rem;
+         margin-botton 1rem;
+    }
+    .fig{
+        text-align: center;
+        padding: 1.5rem;
+        min-width: 9.375rem;
+        border:2px solid #667eea;
+        border-radius: 5px;
+
+
+    }
+
+
+    
+  
